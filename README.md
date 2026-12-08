@@ -13,7 +13,7 @@ Unsupervised learning project (M1, Université Paris-Saclay, 2025). We reduce th
 ## Repository layout
 
 ```text
-wine-quality-pca-acc/
+wine-quality-pca-clustering/
 ├── data/raw/           # original dataset (winequality-white.csv)
 ├── data/scaled/        # cleaned and scaled versions
 ├── notebooks/          # analysis_pca_clustering.ipynb
